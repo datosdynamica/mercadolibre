@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+ml_tokens/
+empresas/
+locks/
+
+*.log
+*.txt
+*.json
+
+vendor/
+node_modules/
